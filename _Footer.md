@@ -1,0 +1,1 @@
+*CodeSync in its version 2 is provided as-is, due to its open source nature and the target users it has been designed to be simple and flexible, but we cannot guarantee that every function is actually tested under any possible scenario*
