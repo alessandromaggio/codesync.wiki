@@ -29,10 +29,10 @@ Once you have python, you also need the external library *requests*. In order to
 Once you have python and requests on your device just put the files of the CodeSync client folder where you think it would be best.
 ## Configuring the client
 Configuring the client is the most important part. Open the **codesync.cfg** file with notepad or, even better, Notepad++. Then, add one command per line.
-*  **device *device-name* ** - REQUIRED, define the device name used to fetch files specific for this device
-*  **default-projects-root *folder-absolute-path*** - REQUIRED, specify where to put the projects you download from the server
-*  **project *project-name* *absolute-path* ** - OPTIONAL, for the projects you wish, you can define another folder which is not the default and that will override also the project name, being completely transparent to the server
-*  **server *url* ** - REQUIRED, Specify the URL of your codesync server
+* **device *device-name* ** - REQUIRED, define the device name used to fetch files specific for this device
+* **default-projects-root *folder-absolute-path* ** - REQUIRED, specify where to put the projects you download from the server
+* **project *project-name* *absolute-path* ** - OPTIONAL, for the projects you wish, you can define another folder which is not the default and that will override also the project name, being completely transparent to the server
+* **server *url* ** - REQUIRED, Specify the URL of your codesync server
 Save the file and you're done! Now you can run **python codesync.py -sync all** to synchronize your projects.
 
 ### Automatic Synchronization
