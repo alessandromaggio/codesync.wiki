@@ -7,11 +7,13 @@ CodeSync is a lightweight application by nature. It just transfer files over an 
 With that consideration in mind, we can analyze the technical prerequisites needed.
 ## Prerequisites
 As a pre-requisite, the machine that you will transform in a CodeSync server will have to run **Apache webserver**. It is very easy to install on linux and on windows you can use XAMPP to do it in a next-next-next way. Apache webserver is mandatory, since CodeSync server takes advantage of the Apache's unique features. Another web server will not work. Once you get that Apache running, we can move to the next step.
+
 ## Installation
 1. Download codesync from github and get the latest version
 2. Take all the contents of the "server" folder of codesync and put it into your *www root* (its patch will be **/etc/var/www** on many linux distributions and **C:/xampp** on Windows, if you are using XAMPP)
 3. Make sure you started the server by accessing http://localhost
-Boom! The server is ready to go, but it will not actually make anything. To make it synchronize device you will need to configure it
+Boom! The server is ready to go, but it will not actually make anything. To make it synchronize device you will need to configure it.
+
 ## Configuring the server
 Configuring the server is actually quite easy, it is all just about creating folders and files.
 * Under the www root, you can create folder with the name you like: these folders represents devices, a device which is configured with that name will know that has to get these files. For now, don't worry about how to configure names on devices, it is part of the client configuration
